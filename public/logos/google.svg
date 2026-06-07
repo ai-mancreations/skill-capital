@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 210 60">
+  <defs>
+    <style>.title{font-family:Inter,system-ui,sans-serif;font-size:28px;font-weight:700;letter-spacing:-0.03em;}.g{fill:#4285F4;}.o1{fill:#EA4335;}.o2{fill:#FBBC05;}.l{fill:#34A853;}.e{fill:#EA4335;}</style>
+  </defs>
+  <rect width="210" height="60" rx="12" fill="#fff"/>
+  <path class="g" d="M20 18a12 12 0 1 1 0 24h4V18h-4z"/>
+  <path class="o1" d="M35 18h4v24h-4z"/>
+  <path class="l" d="M45 18h4v24h-4z"/>
+  <text x="60" y="40" class="title">Google</text>
+</svg>
